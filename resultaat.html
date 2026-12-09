@@ -1,47 +1,206 @@
 <!DOCTYPE html>
 <html lang="nl">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quishing Test</title>
 
-    <link rel="stylesheet" href="styles.css">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Even opletten...</title>
+
+<link rel="stylesheet" href="styles.css">
+
+<style>
+
+.result-card{
+
+max-width:900px;
+
+margin:auto;
+
+padding:50px;
+
+background:white;
+
+border-radius:30px;
+
+box-shadow:
+0 30px 80px rgba(0,0,0,.2);
+
+}
+
+.stop{
+
+font-size:4rem;
+text-align:center;
+
+margin-bottom:20px;
+
+animation:pulse 2s infinite;
+}
+
+.warning{
+
+text-align:center;
+
+font-size:2rem;
+
+font-weight:800;
+
+margin-bottom:10px;
+}
+
+.subwarning{
+
+text-align:center;
+
+font-size:1.2rem;
+
+color:#64748b;
+
+margin-bottom:40px;
+}
+
+.risk-box{
+
+background:#fff3cd;
+
+padding:25px;
+
+border-radius:20px;
+
+margin-bottom:30px;
+
+}
+
+.data-box{
+
+background:#f8fafc;
+
+padding:25px;
+
+border-radius:20px;
+
+margin-bottom:30px;
+}
+
+.data-box ul{
+
+margin-top:15px;
+padding-left:25px;
+}
+
+.learn-box{
+
+background:#eaf7ff;
+
+padding:25px;
+
+border-radius:20px;
+
+margin-bottom:30px;
+}
+
+.learn-box ul{
+
+margin-top:15px;
+padding-left:25px;
+}
+
+.final-box{
+
+background:#f0fdf4;
+
+padding:30px;
+
+border-radius:20px;
+
+text-align:center;
+}
+
+.button{
+
+display:inline-block;
+
+margin-top:20px;
+
+padding:18px 30px;
+
+background:#2563eb;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:14px;
+
+font-weight:700;
+}
+
+@keyframes pulse{
+
+0%,100%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.08);
+}
+
+}
+
+</style>
+
 </head>
+
 <body>
 
-<div class="card">
+<div class="result-card">
 
-    <h1>⚠️ Quishing Test</h1>
+<div class="stop">
+⚠️
+</div>
 
-    <h2>Dit was een sensibiliseringsactie</h2>
+<div class="warning">
+STOP EVEN
+</div>
 
-    <p>
-        Je hebt zonet een QR-code gescand en persoonlijke gegevens ingevuld.
-    </p>
+<div class="subwarning">
 
-    <p>
-        Dat lijkt onschuldig, maar cybercriminelen gebruiken exact dezelfde techniek
-        om mensen naar valse websites te leiden.
-    </p>
-
-    <h2>Wat is quishing?</h2>
-
-    <p>
-        Quishing is phishing via QR-codes.
-    </p>
-
-    <ul>
-        <li>Controleer altijd de bestemming van een QR-code.</li>
-        <li>Geef niet zomaar persoonsgegevens door.</li>
-        <li>Kijk kritisch naar wedstrijden en acties.</li>
-        <li>Controleer altijd wie de afzender is.</li>
-    </ul>
-
-    <p>
-        Bedankt voor je deelname aan deze bewustmakingsactie.
-    </p>
+Deze actie bestond niet echt.
 
 </div>
 
-</body>
-</html>
+<div class="risk-box">
+
+<h2>Wat gebeurde er?</h2>
+
+<p>
+
+Je kwam op deze pagina terecht via een QR-code.
+
+Daarna vulde je vrijwillig persoonsgegevens in omdat:
+
+</p>
+
+<ul>
+
+<li>de website professioneel oogde</li>
+
+<li>er een aantrekkelijk voordeel beloofd werd</li>
+
+<li>de registratie eenvoudig leek</li>
+
+</ul>
+
+<p>
+
+Dat is exact hoe cybercriminelen vandaag slachtoffers proberen te overtuigen.
+
+</p>
+
+</div>
+
+<div class="data-box">
+
+<h2>Welke gegevens wilde
