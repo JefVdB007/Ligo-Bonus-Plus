@@ -6,11 +6,35 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Even opletten...</title>
-
-<link rel="stylesheet" href="styles.css">
+<title>Even goed opletten</title>
 
 <style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+font-family:
+Segoe UI,
+sans-serif;
+
+background:
+linear-gradient(
+135deg,
+#0f172a,
+#1e293b,
+#334155
+);
+
+padding:30px;
+
+min-height:100vh;
+
+}
 
 .result-card{
 
@@ -18,58 +42,70 @@ max-width:900px;
 
 margin:auto;
 
-padding:50px;
-
 background:white;
 
 border-radius:30px;
+
+padding:40px;
 
 box-shadow:
 0 30px 80px rgba(0,0,0,.2);
 
 }
 
-.stop{
+.warning{
 
-font-size:4rem;
+font-size:2.5rem;
+
+font-weight:800;
+
 text-align:center;
 
 margin-bottom:20px;
 
-animation:pulse 2s infinite;
+color:#142c73;
+
 }
 
-.warning{
+.intro-box{
 
-text-align:center;
-
-font-size:2rem;
-
-font-weight:800;
-
-margin-bottom:10px;
-}
-
-.subwarning{
-
-text-align:center;
-
-font-size:1.2rem;
-
-color:#64748b;
-
-margin-bottom:40px;
-}
-
-.risk-box{
-
-background:#fff3cd;
+background:#eaf7ff;
 
 padding:25px;
 
 border-radius:20px;
 
+text-align:center;
+
 margin-bottom:30px;
+
+line-height:1.7;
+
+}
+
+.section{
+
+margin-bottom:25px;
+
+}
+
+.section h2{
+
+margin-bottom:15px;
+
+color:#0f172a;
+
+}
+
+.risk-box{
+
+background:#fff7d6;
+
+padding:25px;
+
+border-radius:20px;
+
+line-height:1.7;
 
 }
 
@@ -81,41 +117,48 @@ padding:25px;
 
 border-radius:20px;
 
-margin-bottom:30px;
-}
+line-height:1.7;
 
-.data-box ul{
-
-margin-top:15px;
-padding-left:25px;
 }
 
 .learn-box{
 
-background:#eaf7ff;
+background:#effcf3;
 
 padding:25px;
 
 border-radius:20px;
 
-margin-bottom:30px;
+line-height:1.7;
+
 }
 
-.learn-box ul{
+ul{
 
 margin-top:15px;
+
 padding-left:25px;
+
+}
+
+li{
+
+margin-bottom:8px;
+
 }
 
 .final-box{
 
-background:#f0fdf4;
+background:#f4f7fb;
 
 padding:30px;
 
 border-radius:20px;
 
 text-align:center;
+
+margin-top:30px;
+
 }
 
 .button{
@@ -124,7 +167,7 @@ display:inline-block;
 
 margin-top:20px;
 
-padding:18px 30px;
+padding:16px 30px;
 
 background:#2563eb;
 
@@ -132,19 +175,38 @@ color:white;
 
 text-decoration:none;
 
+font-weight:700;
+
 border-radius:14px;
 
-font-weight:700;
+transition:.3s;
+
 }
 
-@keyframes pulse{
+.button:hover{
 
-0%,100%{
-transform:scale(1);
+background:#1d4ed8;
+
 }
 
-50%{
-transform:scale(1.08);
+@media(max-width:768px){
+
+body{
+
+padding:15px;
+
+}
+
+.result-card{
+
+padding:25px;
+
+}
+
+.warning{
+
+font-size:1.8rem;
+
 }
 
 }
@@ -157,19 +219,32 @@ transform:scale(1.08);
 
 <div class="result-card">
 
-<div class="stop">
-⚠️
-</div>
-
 <div class="warning">
-STOP EVEN
+
+Even goed opletten
+
 </div>
 
-<div class="subwarning">
+<div class="intro-box">
+
+<p>
 
 Deze actie bestond niet echt.
 
+</p>
+
+<br>
+
+<p>
+
+Je nam deel aan een sensibiliseringsoefening van
+<strong>Ligo Kempen</strong> rond phishing en quishing.
+
+</p>
+
 </div>
+
+<div class="section">
 
 <div class="risk-box">
 
@@ -179,28 +254,30 @@ Deze actie bestond niet echt.
 
 Je kwam op deze pagina terecht via een QR-code.
 
-Daarna vulde je vrijwillig persoonsgegevens in omdat:
-
 </p>
 
-<ul>
-
-<li>de website professioneel oogde</li>
-
-<li>er een aantrekkelijk voordeel beloofd werd</li>
-
-<li>de registratie eenvoudig leek</li>
-
-</ul>
+<br>
 
 <p>
 
-Dat is exact hoe cybercriminelen vandaag slachtoffers proberen te overtuigen.
+Daarna werd gevraagd om persoonlijke gegevens in te vullen.
+
+De website zag er betrouwbaar uit en er werd een voordeel of beloning voorgesteld.
+
+</p>
+
+<br>
+
+<p>
+
+Dat is precies hoe cybercriminelen mensen proberen te overtuigen om gegevens achter te laten.
 
 </p>
 
 </div>
 
-<div class="data-box">
+</div>
 
-<h2>Welke gegevens wilde
+<div class="section">
+
+<div class
