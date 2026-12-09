@@ -1,8 +1,6 @@
 <!DOCTYPE html>
 <html lang="nl">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -18,25 +16,17 @@ box-sizing:border-box;
 
 body{
 
-font-family:
-Segoe UI,
-sans-serif;
+font-family:Segoe UI,sans-serif;
 
-background:
-linear-gradient(
-135deg,
-#0f172a,
-#1e293b,
-#334155
-);
+background:#f4f7fb;
 
 padding:20px;
 
-min-height:100vh;
+color:#222;
 
 }
 
-.result-card{
+.container{
 
 max-width:900px;
 
@@ -44,92 +34,68 @@ margin:auto;
 
 background:white;
 
-border-radius:30px;
+padding:35px;
 
-padding:40px;
+border-radius:20px;
 
 box-shadow:
-0 30px 80px rgba(0,0,0,.2);
+0 10px 30px rgba(0,0,0,.08);
 
 }
 
-.warning{
+h1{
 
-font-size:2.2rem;
-
-font-weight:800;
+color:#1d4ed8;
 
 text-align:center;
 
-margin-bottom:25px;
+margin-bottom:20px;
 
-color:#142c73;
+font-size:2rem;
 
 }
 
-.intro-box{
+.box{
+
+padding:25px;
+
+border-radius:16px;
+
+margin-bottom:20px;
+
+line-height:1.7;
+
+}
+
+.intro{
 
 background:#eaf7ff;
 
-padding:25px;
-
-border-radius:20px;
-
-text-align:center;
-
-line-height:1.7;
-
-margin-bottom:25px;
-
 }
 
-.section{
-
-margin-bottom:25px;
-
-}
-
-.section h2{
-
-margin-bottom:15px;
-
-color:#0f172a;
-
-}
-
-.info-box{
+.info{
 
 background:#f8fafc;
 
-padding:25px;
+}
 
-border-radius:20px;
+.green{
 
-line-height:1.7;
+background:#eefcf2;
 
 }
 
-.learn-box{
+.yellow{
 
-background:#effcf3;
-
-padding:25px;
-
-border-radius:20px;
-
-line-height:1.7;
+background:#fff8dc;
 
 }
 
-.remember-box{
+h2{
 
-background:#fff7d6;
+margin-bottom:12px;
 
-padding:25px;
-
-border-radius:20px;
-
-line-height:1.7;
+font-size:1.3rem;
 
 }
 
@@ -137,7 +103,7 @@ ul{
 
 padding-left:25px;
 
-margin-top:15px;
+margin-top:10px;
 
 }
 
@@ -151,9 +117,7 @@ margin-bottom:8px;
 
 display:inline-block;
 
-margin-top:25px;
-
-padding:16px 30px;
+padding:15px 25px;
 
 background:#2563eb;
 
@@ -161,17 +125,11 @@ color:white;
 
 text-decoration:none;
 
-font-weight:700;
+border-radius:12px;
 
-border-radius:14px;
+font-weight:bold;
 
-transition:.3s;
-
-}
-
-.button:hover{
-
-background:#1d4ed8;
+margin-top:20px;
 
 }
 
@@ -181,6 +139,93 @@ text-align:center;
 
 }
 
+.footer{
+
+margin-top:20px;
+
+font-size:.95rem;
+
+color:#555;
+
+}
+
 @media(max-width:768px){
 
-.result-card
+.container{
+
+padding:20px;
+
+}
+
+h1{
+
+font-size:1.7rem;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Even goed opletten</h1>
+
+<div class="box intro">
+
+<p>
+Deze actie bestond niet echt.
+</p>
+
+<br>
+
+<p>
+Je deed net een klein testje van <strong>Ligo Kempen</strong>.
+</p>
+
+<p>
+Het doel was om te tonen hoe gemakkelijk iemand via een QR-code persoonlijke gegevens kan vragen.
+</p>
+
+</div>
+
+<div class="box info">
+
+<h2>Wat gebeurde er?</h2>
+
+<p>
+Je scande een QR-code en kwam op een website terecht die betrouwbaar leek.
+</p>
+
+<br>
+
+<p>
+Daar werd gevraagd om enkele persoonlijke gegevens in te vullen.
+</p>
+
+<br>
+
+<p>
+Oplichters gebruiken vaak dezelfde techniek om mensen naar valse websites te leiden.
+</p>
+
+</div>
+
+<div class="box info">
+
+<h2>Welke gegevens vroeg deze website?</h2>
+
+<ul>
+<li>✅ Je naam</li>
+<li>✅ Je e-mailadres</li>
+<li>✅ Je telefoonnummer</li>
+</ul>
+
+<br>
+
+<p>
+Deze gegevens lijken misschien onschuldig, maar kunnen gebruikt worden om geloofwaardige berichten, e-mails of telefoontjes te sturen.
