@@ -1,70 +1,152 @@
 <!DOCTYPE html>
 <html lang="nl">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ligo Bonus+</title>
 
-    <link rel="stylesheet" href="styles.css">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ligo Bonus+</title>
+
+<link rel="stylesheet" href="styles.css">
+
 </head>
+
 <body>
 
-<div class="hero">
+<div class="bg-glow"></div>
 
-    <div class="card">
+<div class="container">
 
-        <div class="badge">
-            Nieuw in de Kempen
-        </div>
+<div class="card">
 
-        <h1>Ligo Bonus+</h1>
+<div class="badge">
+Nieuw in de Kempen
+</div>
 
-        <h2>Ontdek hoe jij digitaal tot €100 per jaar kunt besparen</h2>
+<div class="logo">
 
-        <p>
-            Slim besparen op telecom, energie, online aankopen en digitale diensten.
-        </p>
+<span class="logo-ligo">Ligo</span>
+<span class="logo-bonus">Bonus</span>
+<span class="logo-plus">+</span>
 
-        <div class="benefits">
+</div>
 
-            <div class="benefit">📱 Telecom</div>
-            <div class="benefit">⚡ Energie</div>
-            <div class="benefit">🛒 Online voordeel</div>
-            <div class="benefit">🏛️ Overheidsdiensten</div>
+<img
+src="assets/hero.png"
+class="hero-image"
+alt="Digitaal voordeel">
 
-        </div>
+<h1>
 
-        <div class="gift">
-            🎁 Maak kans op een cadeaubon van €25
-        </div>
+Ontdek welke digitale voordelen en kortingen
+voor jou beschikbaar zijn
 
-        <form id="bonusForm">
+</h1>
 
-            <input
-                type="text"
-                placeholder="Voornaam en naam"
-                id="naam"
-                required>
+<p class="subtitle">
 
-            <input
-                type="email"
-                placeholder="E-mailadres"
-                id="email"
-                required>
+Slim besparen op telecom, energie,
+online aankopen en digitale diensten.
 
-            <input
-                type="tel"
-                placeholder="Telefoonnummer"
-                id="telefoon"
-                required>
+</p>
 
-            <button type="submit">
-                Ontvang mijn voordeeloverzicht
-            </button>
+<div class="counter">
 
-        </form>
+⭐ Al 428 Kempenaars ontdekten hun digitaal voordeel
 
-    </div>
+</div>
+
+<div class="benefits">
+
+<div class="benefit">
+📱 Telecom
+</div>
+
+<div class="benefit">
+⚡ Energie
+</div>
+
+<div class="benefit">
+🛒 Online voordeel
+</div>
+
+<div class="benefit">
+🏛️ Overheidsdiensten
+</div>
+
+</div>
+
+<div class="gift">
+
+🎁 Maak kans op een cadeaubon van €25
+
+</div>
+
+<form id="bonusForm">
+
+<input
+id="naam"
+type="text"
+placeholder="Voornaam en naam"
+required>
+
+<input
+id="email"
+type="email"
+placeholder="E-mailadres"
+required>
+
+<input
+id="telefoon"
+type="tel"
+placeholder="Telefoonnummer"
+required>
+
+<button type="submit">
+
+Bekijk mijn digitale voordelen →
+
+</button>
+
+</form>
+
+<div class="trust">
+
+✅ Gratis deelname<br>
+✅ Persoonlijk overzicht via e-mail<br>
+✅ Registratie duurt minder dan 1 minuut
+
+</div>
+
+</div>
+
+</div>
+
+<div id="loadingScreen">
+
+<div class="loadingCard">
+
+<h2>
+Voordelen worden berekend...
+</h2>
+
+<div class="progress">
+
+<div
+id="progressBar"
+class="progressBar">
+</div>
+
+</div>
+
+<p id="loadingText">
+
+Gegevens verwerken...
+
+</p>
+
+</div>
 
 </div>
 
