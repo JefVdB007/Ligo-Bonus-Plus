@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="nl">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -14,48 +16,78 @@ padding:0;
 box-sizing:border-box;
 }
 
+html,
 body{
 
-font-family:Segoe UI,sans-serif;
+font-family:
+Segoe UI,
+Arial,
+sans-serif;
 
 background:#f4f7fb;
 
-padding:20px;
-
 color:#222;
+
+overflow-x:hidden;
 
 }
 
-.container{
+body{
+
+padding:20px;
+
+}
+
+.result-card{
 
 max-width:900px;
 
-margin:auto;
+margin:0 auto;
 
 background:white;
 
 padding:35px;
 
-border-radius:20px;
+border-radius:24px;
 
 box-shadow:
 0 10px 30px rgba(0,0,0,.08);
 
 }
 
-h1{
-
-color:#1d4ed8;
+.warning{
 
 text-align:center;
 
-margin-bottom:20px;
+font-size:2.2rem;
 
-font-size:2rem;
+font-weight:800;
+
+color:#1d4ed8;
+
+margin-bottom:25px;
 
 }
 
-.box{
+.intro-box{
+
+background:#eaf7ff;
+
+padding:25px;
+
+border-radius:16px;
+
+margin-bottom:20px;
+
+line-height:1.7;
+
+text-align:center;
+
+}
+
+.info-box{
+
+background:#f8fafc;
 
 padding:25px;
 
@@ -67,35 +99,61 @@ line-height:1.7;
 
 }
 
-.intro{
-
-background:#eaf7ff;
-
-}
-
-.info{
-
-background:#f8fafc;
-
-}
-
-.green{
+.learn-box{
 
 background:#eefcf2;
 
+padding:25px;
+
+border-radius:16px;
+
+margin-bottom:20px;
+
+line-height:1.7;
+
 }
 
-.yellow{
+.remember-box{
 
 background:#fff8dc;
+
+padding:25px;
+
+border-radius:16px;
+
+margin-bottom:20px;
+
+line-height:1.7;
+
+}
+
+.reassurance{
+
+background:#eaf7ff;
+
+border:2px solid #bfdbfe;
+
+padding:25px;
+
+border-radius:16px;
+
+margin-bottom:25px;
+
+line-height:1.7;
+
+}
+
+.reassurance h2{
+
+color:#1d4ed8;
+
+margin-bottom:15px;
 
 }
 
 h2{
 
-margin-bottom:12px;
-
-font-size:1.3rem;
+margin-bottom:15px;
 
 }
 
@@ -113,53 +171,61 @@ margin-bottom:8px;
 
 }
 
-.button{
-
-display:inline-block;
-
-padding:15px 25px;
-
-background:#2563eb;
-
-color:white;
-
-text-decoration:none;
-
-border-radius:12px;
-
-font-weight:bold;
-
-margin-top:20px;
-
-}
-
 .center{
 
 text-align:center;
 
 }
 
-.footer{
+.button{
 
-margin-top:20px;
+display:inline-block;
 
-font-size:.95rem;
+background:#2563eb;
 
-color:#555;
+color:white;
+
+padding:16px 30px;
+
+border-radius:12px;
+
+text-decoration:none;
+
+font-weight:700;
+
+}
+
+.button:hover{
+
+background:#1d4ed8;
 
 }
 
 @media(max-width:768px){
 
-.container{
+body{
+
+padding:10px;
+
+}
+
+.result-card{
 
 padding:20px;
 
 }
 
-h1{
+.warning{
 
 font-size:1.7rem;
+
+}
+
+.button{
+
+display:block;
+
+width:100%;
 
 }
 
@@ -171,11 +237,13 @@ font-size:1.7rem;
 
 <body>
 
-<div class="container">
+<div class="result-card">
 
-<h1>Even goed opletten</h1>
+<div class="warning">
+Even goed opletten
+</div>
 
-<div class="box intro">
+<div class="intro-box">
 
 <p>
 Deze actie bestond niet echt.
@@ -184,7 +252,8 @@ Deze actie bestond niet echt.
 <br>
 
 <p>
-Je deed net een klein testje van <strong>Ligo Kempen</strong>.
+Je deed net een klein testje van
+<strong>Ligo Kempen</strong>.
 </p>
 
 <p>
@@ -193,7 +262,7 @@ Het doel was om te tonen hoe gemakkelijk iemand via een QR-code persoonlijke geg
 
 </div>
 
-<div class="box info">
+<div class="info-box">
 
 <h2>Wat gebeurde er?</h2>
 
@@ -215,17 +284,68 @@ Oplichters gebruiken vaak dezelfde techniek om mensen naar valse websites te lei
 
 </div>
 
-<div class="box info">
+<div class="info-box">
 
 <h2>Welke gegevens vroeg deze website?</h2>
 
 <ul>
+
 <li>✅ Je naam</li>
+
 <li>✅ Je e-mailadres</li>
+
 <li>✅ Je telefoonnummer</li>
+
 </ul>
 
 <br>
 
 <p>
 Deze gegevens lijken misschien onschuldig, maar kunnen gebruikt worden om geloofwaardige berichten, e-mails of telefoontjes te sturen.
+</p>
+
+</div>
+
+<div class="learn-box">
+
+<h2>Wat is quishing?</h2>
+
+<p>
+Quishing is phishing met een QR-code.
+</p>
+
+<br>
+
+<p>
+Bij gewone phishing krijg je meestal een link via e-mail, sms of een bericht.
+</p>
+
+<br>
+
+<p>
+Bij quishing zit die link verborgen achter een QR-code.
+</p>
+
+<br>
+
+<p>
+Na het scannen kom je terecht op een website die echt lijkt, maar dat niet altijd is.
+</p>
+
+<br>
+
+<p>
+Zo proberen oplichters persoonlijke gegevens, wachtwoorden of betaalgegevens te verzamelen.
+</p>
+
+</div>
+
+<div class="remember-box">
+
+<h2>Wat kun je onthouden?</h2>
+
+<ul>
+
+<li>Controleer altijd waar een QR-code naartoe leidt.</li>
+
+<li>Wees
