@@ -537,3 +537,12 @@ padding:25px;
 }
 
 }
+form{
+
+display:flex;
+
+flex-direction:column;
+
+gap:15px;
+
+}
