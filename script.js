@@ -1,7 +1,5 @@
 const form =
-document.getElementById(
-'bonusForm'
-);
+document.getElementById('bonusForm');
 
 form.addEventListener(
 'submit',
@@ -9,37 +7,31 @@ function(e){
 
 e.preventDefault();
 
-document
-.getElementById(
-'loadingScreen'
-)
-.style.display='flex';
+const loading =
+document.getElementById('loadingScreen');
 
-const steps = [
+loading.style.display='flex';
+
+const text =
+document.getElementById('loadingText');
+
+const bar =
+document.getElementById('progressBar');
+
+const stappen = [
 
 'Gegevens verwerken...',
-'Voordeelanalyse uitvoeren...',
-'Kortingen zoeken...',
-'Digitale voordelen vergelijken...',
-'Persoonlijk overzicht opmaken...'
+'Gemeente analyseren...',
+'Voordelen zoeken...',
+'Persoonlijk overzicht samenstellen...',
+'Resultaat voorbereiden...'
 
 ];
 
 let index = 0;
 let progress = 0;
 
-const text =
-document.getElementById(
-'loadingText'
-);
-
-const bar =
-document.getElementById(
-'progressBar'
-);
-
-const timer =
-setInterval(()=>{
+const timer = setInterval(() => {
 
 progress += 20;
 
@@ -47,7 +39,7 @@ bar.style.width =
 progress + '%';
 
 text.innerText =
-steps[index];
+stappen[index];
 
 index++;
 
@@ -60,6 +52,6 @@ window.location.href =
 
 }
 
-},900);
+},1000);
 
 });
