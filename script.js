@@ -94,7 +94,7 @@ form.addEventListener('submit', async function(e){
             try{
 
                 await fetch(
-                    'https://defaultb5f41059cf434097975b9f93c2c821.6c.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/08/workflows/47d715c566954d61b92616e20dc8856f/triggers/manual/paths/invoke?api-version=1',
+                    'https://defaultb5f41059cf434097975b9f93c2c821.6c.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/08/workflows/47d715c566954d61b92616e20dc8856f/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=FMV172VPLDMHH6dgM_dVlkytmc6sPIr0Rzf7dPhJbe8',
                     {
                         method:'POST',
                         headers:{
