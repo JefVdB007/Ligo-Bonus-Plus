@@ -1,57 +1,59 @@
 const form =
 document.getElementById('bonusForm');
 
-form.addEventListener(
-'submit',
-function(e){
+form.addEventListener('submit', function(e){
 
-e.preventDefault();
+    e.preventDefault();
 
-const loading =
-document.getElementById('loadingScreen');
+    const loading =
+    document.getElementById('loadingScreen');
 
-loading.style.display='flex';
+    loading.style.display = 'flex';
 
-const text =
-document.getElementById('loadingText');
+    const bar =
+    document.getElementById('progressBar');
 
-const bar =
-document.getElementById('progressBar');
+    const text =
+    document.getElementById('loadingText');
 
-const stappen = [
+    const stappen = [
 
-'Gegevens verwerken...',
-'Gemeente analyseren...',
-'Voordelen zoeken...',
-'Persoonlijk overzicht samenstellen...',
-'Resultaat voorbereiden...'
+        'Gegevens verwerken...',
+        'Gemeente analyseren...',
+        'Voordelen zoeken...',
+        'Persoonlijk overzicht samenstellen...',
+        'Resultaat voorbereiden...'
 
-];
+    ];
 
-let index = 0;
-let progress = 0;
+    let index = 0;
+    let progress = 0;
 
-const timer = setInterval(() => {
+    const timer = setInterval(() => {
 
-progress += 20;
+        progress += 20;
 
-bar.style.width =
-progress + '%';
+        bar.style.width =
+        progress + '%';
 
-text.innerText =
-stappen[index];
+        text.innerText =
+        stappen[index];
 
-index++;
+        index++;
 
-if(progress >= 100){
+        if(progress >= 100){
 
-clearInterval(timer);
+            clearInterval(timer);
 
-window.location.href =
-'resultaat.html';
+            setTimeout(() => {
 
-}
+                window.location.href =
+                'resultaat.html';
 
-},1000);
+            }, 500);
+
+        }
+
+    }, 1000);
 
 });
