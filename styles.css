@@ -535,8 +535,6 @@ font-size:1.5rem;
 padding:25px;
 
 }
-
-}
 form{
 
 display:flex;
@@ -544,10 +542,5 @@ display:flex;
 flex-direction:column;
 
 gap:15px;
-
-}
-#loadingScreen{
-
-display:none !important;
 
 }
